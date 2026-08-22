@@ -1,5 +1,11 @@
 AI SQL Query Generator + Data Explainer
 
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![Status](https://img.shields.io/badge/status-active-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Free APIs](https://img.shields.io/badge/AI%20cost-%240%20(free%20tier)-success)
+
+
 Problem: SQL is one of the most valuable analyst skills, but not every business stakeholder knows it. This project lets anyone query a database in plain english safely.
 
 What it does:
